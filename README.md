@@ -1,3 +1,8 @@
+[!WARNING]
+UNMAINTAINED — This repository is archived and read-only.
+I am no longer actively maintaining this project or responding to issues and pull requests. Feel free to fork the repository if you wish to continue development.
+
+
 # blog
 
 ## CLI Commands
